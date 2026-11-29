@@ -1,26 +1,23 @@
 
 # Git Practice
 
-## About This Repository
-This repository is created for practicing Git and GitHub.
+## About This Project
+This repository is created to practice Git and GitHub.
 
-## Useful Git Commands
+## What I Am Learning
+- Creating a GitHub repository
+- Cloning a repository
+- Creating branches
+- Committing changes
+- Pushing changes to GitHub
+- Creating Pull Requests
 
-1. git init - Initialize a repository.
-2. git clone - Clone a repository.
-3. git add - Stage changes.
-4. git commit - Save changes.
-5. git push - Upload changes to GitHub.
-6. git pull - Download the latest changes.
-7. git branch - Check branches.
-8. git status - Check repository status.
+## Git Commands
+- git clone: Clone a repository
+- git checkout -b: Create a new branch
+- git add: Stage changes
+- git commit: Save changes
+- git push: Upload changes to GitHub
 
-## Branch Information
-Current branch: feature-update
-
-## Learning Objectives
-- Learn Git basics.
-- Understand GitHub repositories.
-- Practice branching.
-- Learn commits and pushing.
-- Understand Pull Requests.
+## Purpose
+To improve my practical knowledge of Git and GitHub.
